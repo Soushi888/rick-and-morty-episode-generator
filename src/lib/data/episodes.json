@@ -1,0 +1,1555 @@
+[
+  {
+    "id": "S01E01",
+    "season": 1,
+    "episode": 1,
+    "title": "Pilot",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-1-pilot",
+    "airDate": "2013-12-02",
+    "description": "Rick takes Morty to another dimension to get some seeds for him but Morty's parents are considering to put Rick in a retirement home for keeping Morty away from school to help him in his lab.",
+    "characters": [
+      "Rick",
+      "Morty"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S01E02",
+    "season": 1,
+    "episode": 2,
+    "title": "Lawnmower Dog",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-2-lawnmower-dog",
+    "airDate": "2013-12-09",
+    "description": "Morty's small, white dog Snuffles gets on the nerves of the family, so Rick quickly builds a knowledge enhancing helmet for the dog. In the meantime, Rick and Morty decide to incept the dreams of Morty's math teacher, Mr. Goldenfold in order to convince him to give Morty A's in math. While the duo are sent on an epic dream world journey, Snuffles slowly gains sentience, which leads to a slew of even more problems.",
+    "characters": [
+      "Rick",
+      "Morty"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S01E03",
+    "season": 1,
+    "episode": 3,
+    "title": "Anatomy Park",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-3-anatomy-park",
+    "airDate": "2013-12-16",
+    "description": "It's around Christmas time and Jerry's parents are coming to visit so he wants everybody to have a normal holiday without technology and without Rick. Fortunately for him, Rick has other plans, involving building a molecular theme park inside of a friend of his named Ruben, and he shrinks down Morty and sends him in there to test it out.",
+    "characters": [
+      "Rick",
+      "Morty"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S01E04",
+    "season": 1,
+    "episode": 4,
+    "title": "M. Night Shaym-Aliens!",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-4-m-night-shaym-aliens",
+    "airDate": "2014-01-13",
+    "description": "Aliens send Rick, Morty and Jerry into an alternate reality, and Rick tries to get them out as oblivious Jerry pitches a marketing slogan for apples.",
+    "characters": [
+      "Rick",
+      "Morty"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S01E05",
+    "season": 1,
+    "episode": 5,
+    "title": "Meeseeks and Destroy",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-5-meeseeks-and-destroy",
+    "airDate": "2014-01-20",
+    "description": "Morty has grown weary of Rick's shenanigans, so he leads a supposedly safer adventure. Jerry conjures weird creatures to help him with his golf game.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Mr. Meeseeks"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S01E06",
+    "season": 1,
+    "episode": 6,
+    "title": "Rick Potion #9",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-6-rick-potion-9",
+    "airDate": "2014-01-27",
+    "description": "Rick provides Morty with a love potion to get Jessica. The serum backfires & Rick's attempt to fix things creates Cronenberg inspired monsters. Rick is okay with it but Morty feels partly responsible for creating a living nightmare.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S01E07",
+    "season": 1,
+    "episode": 7,
+    "title": "Raising Gazorpazorp",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-7-raising-gazorpazorp",
+    "airDate": "2014-03-10",
+    "description": "After Morty fathers a child with a sex robot, Rick and Summer visit the robot's planet, where the kid grows into an adult within days.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S01E08",
+    "season": 1,
+    "episode": 8,
+    "title": "Rixty Minutes",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-8-rixty-minutes",
+    "airDate": "2014-03-17",
+    "description": "When Rick hooks up the family's tv receiver with reality-tv shows from alternate dimensions, and allows them to see themselves in different versions of their lives, they begin to wonder what they have, and more importantly - what could have been.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "interdimensional-cable",
+      "anthology",
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S01E09",
+    "season": 1,
+    "episode": 9,
+    "title": "Something Ricked This Way Comes",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-9-something-ricked-this-way-comes",
+    "airDate": "2014-03-24",
+    "description": "Rick is skeptical of Summer's new job at a shop run by the devil. Jerry and Morty argue about Pluto's status as a planet and end up traveling there.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S01E10",
+    "season": 1,
+    "episode": 10,
+    "title": "Close Rick-Counters of the Rick Kind",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-10-close-rick-counters-of-the-rick-kind",
+    "airDate": "2014-04-07",
+    "description": "Rick's just trying to enjoy a nice breakfast, but he's kidnapped by a group of alternate Ricks and taken to stand trial for crimes against Ricks.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Mr. Meeseeks",
+      "Evil Morty"
+    ],
+    "tags": [
+      "evil-morty",
+      "citadel",
+      "multiverse",
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S01E11",
+    "season": 1,
+    "episode": 11,
+    "title": "Ricksy Business",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-episode-11-ricksy-business",
+    "airDate": "2014-04-14",
+    "description": "When Jerry and Beth go away to take part in a re-creation of the sinking of the Titanic, Rick and Summer throw a party that gets out of control.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Birdperson",
+      "Squanchy"
+    ],
+    "tags": [
+      "canon",
+      "season-finale",
+      "classic"
+    ]
+  },
+  {
+    "id": "S02E01",
+    "season": 2,
+    "episode": 1,
+    "title": "A Rickle in Time",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-2-episode-1-a-rickle-in-time",
+    "airDate": "2015-07-26",
+    "description": "Rick unfreezes time, but since he, Morty and Summer have been living for so long on frozen time, a parallel dimension develops.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S02E02",
+    "season": 2,
+    "episode": 2,
+    "title": "Mortynight Run",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-2-episode-2-mortynight-run",
+    "airDate": "2015-08-02",
+    "description": "Morty tries to save a life.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Jerry",
+      "Mr. Meeseeks"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S02E03",
+    "season": 2,
+    "episode": 3,
+    "title": "Auto Erotic Assimilation",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-2-episode-3-auto-erotic-assimilation",
+    "airDate": "2015-08-09",
+    "description": "Rick becomes emotional; Beth and Jerry are hard on each other.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Unity"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S02E04",
+    "season": 2,
+    "episode": 4,
+    "title": "Total Rickall",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-2-episode-4-total-rickall",
+    "airDate": "2015-08-16",
+    "description": "Meeting new friends; Morty goes ballistic.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Mr. Poopybutthole"
+    ],
+    "tags": [
+      "bottle-episode",
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S02E05",
+    "season": 2,
+    "episode": 5,
+    "title": "Get Schwifty",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-2-episode-5-get-schwifty",
+    "airDate": "2015-08-23",
+    "description": "Rick and Morty must step up and save things; a new religion starts up.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Birdperson",
+      "Squanchy"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S02E06",
+    "season": 2,
+    "episode": 6,
+    "title": "The Ricks Must Be Crazy",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-2-episode-6-the-ricks-must-be-crazy",
+    "airDate": "2015-08-30",
+    "description": "Rick forgets to check his oil, and must repair his car.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S02E07",
+    "season": 2,
+    "episode": 7,
+    "title": "Big Trouble in Little Sanchez",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-2-episode-7-big-trouble-in-little-sanchez",
+    "airDate": "2015-09-13",
+    "description": "Rick joins in on hijinks, Beth and Jerry sort out relationship issues.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S02E08",
+    "season": 2,
+    "episode": 8,
+    "title": "Interdimensional Cable 2: Tempting Fate",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-2-episode-8-interdimensional-cable-2-tempting-fate",
+    "airDate": "2015-09-20",
+    "description": "Jerry gets sick and Rick sparks up the TV.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "interdimensional-cable",
+      "anthology",
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S02E09",
+    "season": 2,
+    "episode": 9,
+    "title": "Look Who's Purging Now",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-2-episode-9-look-who-s-purging-now",
+    "airDate": "2015-09-27",
+    "description": "Rick and Morty land on a planet where all the citizens are allowed to commit crimes -- including murder -- without punishment for one night.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S02E10",
+    "season": 2,
+    "episode": 10,
+    "title": "The Wedding Squanchers",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-2-episode-10-the-wedding-squanchers",
+    "airDate": "2015-10-04",
+    "description": "When Jerry accidentally gets transported to the planet hosting Birdperson and Tammy's wedding, the whole family attends the ill-fated ceremony.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Mr. Poopybutthole",
+      "Birdperson",
+      "Squanchy"
+    ],
+    "tags": [
+      "canon",
+      "season-finale",
+      "classic"
+    ]
+  },
+  {
+    "id": "S03E01",
+    "season": 3,
+    "episode": 1,
+    "title": "The Rickshank Rickdemption",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-3-episode-1-the-rickshank-rickdemption",
+    "airDate": "2017-04-01",
+    "description": "Rick, still in galactic prison, puts an intricate escape plan into action. Back on Earth, which is now under federation control, Morty and Summer have an argument about their grandpa.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Birdperson"
+    ],
+    "tags": [
+      "citadel",
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S03E02",
+    "season": 3,
+    "episode": 2,
+    "title": "Rickmancing the Stone",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-3-episode-2-rickmancing-the-stone",
+    "airDate": "2017-07-30",
+    "description": "With the kids dealing with their parents' divorce, Rick takes them to a Mad Max-style universe where he tries to steal a green crystal from a group of scavengers.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S03E03",
+    "season": 3,
+    "episode": 3,
+    "title": "Pickle Rick",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-3-episode-3-pickle-rick",
+    "airDate": "2017-08-06",
+    "description": "Rick turns himself into a pickle while the rest of the family goes to therapy. Now Rick has to figure out how to stop being a pickle.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth"
+    ],
+    "tags": [
+      "bottle-episode",
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S03E04",
+    "season": 3,
+    "episode": 4,
+    "title": "Vindicators 3: The Return of Worldender",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-3-episode-4-vindicators-3-the-return-of-worldender",
+    "airDate": "2017-08-13",
+    "description": "While ostensibly helping a group of superheroes called the Vindicators, Rick instead drunkenly sets up a \"Saw\"-like scenario for them to navigate.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S03E05",
+    "season": 3,
+    "episode": 5,
+    "title": "The Whirly Dirly Conspiracy",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-3-episode-5-the-whirly-dirly-conspiracy",
+    "airDate": "2017-08-20",
+    "description": "Rick takes Jerry on a sympathy adventure to a resort where everyone is immortal when there, and Jerry meets some old acquaintances of Rick's who want payback.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Birdperson"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S03E06",
+    "season": 3,
+    "episode": 6,
+    "title": "Rest and Ricklaxation",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-3-episode-6-rest-and-ricklaxation",
+    "airDate": "2017-08-27",
+    "description": "After another exhausting adventure, Rick and Morty decide they need a vacation. But things go a little haywire when they try a special detox machine.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S03E07",
+    "season": 3,
+    "episode": 7,
+    "title": "The Ricklantis Mixup",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-3-episode-7-the-ricklantis-mixup",
+    "airDate": "2017-09-10",
+    "description": "Rick and Morty encounter a visiting Rick and Morty from the Citadel of Ricks before heading off on an amazing adventure to Atlantis.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Beth",
+      "Evil Morty"
+    ],
+    "tags": [
+      "evil-morty",
+      "citadel",
+      "anthology",
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S03E08",
+    "season": 3,
+    "episode": 8,
+    "title": "Morty's Mind Blowers",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-3-episode-8-morty-s-mind-blowers",
+    "airDate": "2017-09-17",
+    "description": "Rick shows Morty a room filled with memories Morty begged him to remove from his mind, and things go off the rails when Rick starts restoring them.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Mr. Poopybutthole",
+      "Mr. Meeseeks"
+    ],
+    "tags": [
+      "anthology",
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S03E09",
+    "season": 3,
+    "episode": 9,
+    "title": "The ABC's of Beth",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-3-episode-9-the-abc-s-of-beth",
+    "airDate": "2017-09-24",
+    "description": "Rick and Beth sort out issues from her childhood by visiting a world called Froopyland. Morty and Summer are a little wary of Jerry's new girlfriend.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Mr. Poopybutthole"
+    ],
+    "tags": [
+      "canon",
+      "classic"
+    ]
+  },
+  {
+    "id": "S03E10",
+    "season": 3,
+    "episode": 10,
+    "title": "The Rickchurian Mortydate",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-3-episode-10-the-rickchurian-mortydate",
+    "airDate": "2017-10-01",
+    "description": "The president needs help from Rick and Morty, prompting a bit of a confrontation. Beth begins to suspect that she may be a clone.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Mr. Poopybutthole"
+    ],
+    "tags": [
+      "canon",
+      "season-finale",
+      "classic"
+    ]
+  },
+  {
+    "id": "S04E01",
+    "season": 4,
+    "episode": 1,
+    "title": "Edge of Tomorty: Rick Die Rickpeat",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-4-episode-1-edge-of-tomorty-rick-die-rickpeat",
+    "airDate": "2019-11-10",
+    "description": "Rick brings Morty to a planet containing crystals that show whoever is touching them all the ways they may die depending on their choices.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Mr. Meeseeks"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S04E02",
+    "season": 4,
+    "episode": 2,
+    "title": "The Old Man and the Seat",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-4-episode-2-the-old-man-and-the-seat",
+    "airDate": "2019-11-17",
+    "description": "Jerry develops an app at the request of a persistent alien with a \"Do Not Develop My App\" forehead tattoo. A determined Rick tracks a mystery pooper.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S04E03",
+    "season": 4,
+    "episode": 3,
+    "title": "One Crew over the Crewcoo's Morty",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-4-episode-3-one-crew-over-the-crewcoo-s-morty",
+    "airDate": "2019-11-24",
+    "description": "Rick assembles a crew to break into a heist convention, then needs another crew to stop a heist-planning robot. And Morty writes a heist script.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Mr. Poopybutthole"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S04E04",
+    "season": 4,
+    "episode": 4,
+    "title": "Claw and Hoarder: Special Ricktim's Morty",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-4-episode-4-claw-and-hoarder-special-ricktim-s-morty",
+    "airDate": "2019-12-08",
+    "description": "Rick reluctantly gives in to Morty's wishes to get a pet dragon, then things get weird. Jerry befriends a talking cat and they go to Florida.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S04E05",
+    "season": 4,
+    "episode": 5,
+    "title": "Rattlestar Ricklactica",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-4-episode-5-rattlestar-ricklactica",
+    "airDate": "2019-12-15",
+    "description": "Rick and Morty get caught up in a full-on snake war after a space snake bites Morty. Jerry tries to prove he can hang Christmas lights without dying.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S04E06",
+    "season": 4,
+    "episode": 6,
+    "title": "Never Ricking Morty",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-4-episode-6-never-ricking-morty",
+    "airDate": "2020-05-03",
+    "description": "Rick and Morty get caught in a continuity-creating anthology device full of people telling stories about Rick.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Mr. Poopybutthole",
+      "Birdperson",
+      "Evil Morty"
+    ],
+    "tags": [
+      "meta",
+      "anthology",
+      "canon"
+    ]
+  },
+  {
+    "id": "S04E07",
+    "season": 4,
+    "episode": 7,
+    "title": "Promortyus",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-4-episode-7-promortyus",
+    "airDate": "2020-05-10",
+    "description": "Rick and Morty find themselves in a fight against face-hugging aliens who just happen to have an M&M's store.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S04E08",
+    "season": 4,
+    "episode": 8,
+    "title": "The Vat of Acid Episode",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-4-episode-8-the-vat-of-acid-episode",
+    "airDate": "2020-05-17",
+    "description": "Morty challenges Rick to build him the real-life equivalent of a \"save game\" function to live without consequence. Also, there's a giant vat of acid.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "bottle-episode",
+      "canon"
+    ]
+  },
+  {
+    "id": "S04E09",
+    "season": 4,
+    "episode": 9,
+    "title": "Childrick of Mort",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-4-episode-9-childrick-of-mort",
+    "airDate": "2020-05-24",
+    "description": "Jerry's plan to take the whole family on a camping trip is sidetracked when Rick gets news that he may have impregnated a planet.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S04E10",
+    "season": 4,
+    "episode": 10,
+    "title": "Star Mort Rickturn of the Jerri",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-4-episode-10-star-mort-rickturn-of-the-jerri",
+    "airDate": "2020-05-31",
+    "description": "Two Beths, a corporate-sponsored planet incinerator and some faces from the past force Rick and family to \"do a Star Wars\" to save Earth.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon",
+      "season-finale"
+    ]
+  },
+  {
+    "id": "S05E01",
+    "season": 5,
+    "episode": 1,
+    "title": "Mort Dinner Rick Andre",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-5-episode-1-mort-dinner-rick-andre",
+    "airDate": "2021-06-20",
+    "description": "It's a busy night at the Smith house as Rick's nemesis pays a visit and Morty invites a girl over. Then some stuff happens with a portal in the garage.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S05E02",
+    "season": 5,
+    "episode": 2,
+    "title": "Mortyplicity",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-5-episode-2-mortyplicity",
+    "airDate": "2021-06-27",
+    "description": "Killer squids are after the Smiths, but luckily Rick created a decoy family. Or are they real? Can the decoys make decoys? Who's real? Are you real?",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S05E03",
+    "season": 5,
+    "episode": 3,
+    "title": "A Rickconvenient Mort",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-5-episode-3-a-rickconvenient-mort",
+    "airDate": "2021-07-04",
+    "description": "Morty falls head-over-heels in love with an ecological superhero, leaving Summer to join Rick on a bender of interplanetary apocalyptic hedonism.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S05E04",
+    "season": 5,
+    "episode": 4,
+    "title": "Rickdependence Spray",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-5-episode-4-rickdependence-spray",
+    "airDate": "2021-07-11",
+    "description": "The Smiths band together to fight an army of giant mutant sperm, and let's just say everyone would be better off if Morty stays away from Beth's work.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S05E05",
+    "season": 5,
+    "episode": 5,
+    "title": "Amortycan Grickfitti",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-5-episode-5-amortycan-grickfitti",
+    "airDate": "2021-07-18",
+    "description": "Beth crashes Rick and Jerry's hellish guys night out, while Morty and Summer attempt to use a spaceship to impress a cool new kid at school.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S05E06",
+    "season": 5,
+    "episode": 6,
+    "title": "Rick & Morty's Thanksploitation Spectacular",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-5-episode-6-rick-morty-s-thanksploitation-spectacular",
+    "airDate": "2021-07-25",
+    "description": "Rick turns himself into a turkey after he ruffles the President's feathers on Thanksgiving, and the situation soon spirals into total clucking carnage.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S05E07",
+    "season": 5,
+    "episode": 7,
+    "title": "Gotron Jerrysis Rickvangelion",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-5-episode-7-gotron-jerrysis-rickvangelion",
+    "airDate": "2021-08-01",
+    "description": "The Smiths get a lesson on the meaning of family after Rick cancels a trip to Boob World to acquire the fifth and final GoTron ferret.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S05E08",
+    "season": 5,
+    "episode": 8,
+    "title": "Rickternal Friendshine of the Spotless Mort",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-5-episode-8-rickternal-friendshine-of-the-spotless-mort",
+    "airDate": "2021-08-08",
+    "description": "With the rest of the family out of town on a cruise, Rick is left to his own devices at home and decides it's time to reconnect with an old friend.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Birdperson"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S05E09",
+    "season": 5,
+    "episode": 9,
+    "title": "Forgetting Sarick Mortshall",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-5-episode-9-forgetting-sarick-mortshall",
+    "airDate": "2021-09-05",
+    "description": "When Rick starts using birds as sidekicks, Morty finds a new partner in a portal. Is Rick and Morty's interdimensional partnership done forever?",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Jerry"
+    ],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S05E10",
+    "season": 5,
+    "episode": 10,
+    "title": "Rickmurai Jack",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-5-episode-10-rickmurai-jack",
+    "airDate": "2021-09-05",
+    "description": "Rick's still doing the weird crows thing, but a middle-aged Morty hopes to reconnect with Rick, leading them down an emotional path in a familiar location.",
+    "characters": [
+      "Rick",
+      "Morty",
+      "Summer",
+      "Beth",
+      "Jerry",
+      "Mr. Poopybutthole",
+      "Birdperson",
+      "Evil Morty"
+    ],
+    "tags": [
+      "evil-morty",
+      "citadel",
+      "multiverse",
+      "canon",
+      "season-finale"
+    ]
+  },
+  {
+    "id": "S06E01",
+    "season": 6,
+    "episode": 1,
+    "title": "Solaricks",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-6-episode-1",
+    "airDate": "2022-09-04",
+    "description": "They're back, baby! The Smiths deal with last season's fallout, and Rick and Morty are stranded in space floating in the remnants of the citadel.",
+    "characters": [],
+    "tags": [
+      "multiverse",
+      "canon"
+    ]
+  },
+  {
+    "id": "S06E02",
+    "season": 6,
+    "episode": 2,
+    "title": "Rick: A Mort Well Lived",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-6-episode-2-rick-a-mort-well-lived",
+    "airDate": "2022-09-11",
+    "description": "Morty is trapped and Rick needs to save him, but to do so, Summer must do a Die Hard. This won't be easy because she's never seen it.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S06E03",
+    "season": 6,
+    "episode": 3,
+    "title": "Bethic Twinstinct",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-6-episode-3-bethic-twinstinct",
+    "airDate": "2022-09-18",
+    "description": "The Smiths celebrate one of their favourite holidays while Summer and Morty lock into their new ultra-realistic video game console.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S06E04",
+    "season": 6,
+    "episode": 4,
+    "title": "Night Family",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-6-episode-4-night-family",
+    "airDate": "2022-09-25",
+    "description": "The family discover Rick has been using some new technology that they want to try too. After obliging, classic Rick and Morty chaos ensues.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S06E05",
+    "season": 6,
+    "episode": 5,
+    "title": "Final DeSmithation",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-6-episode-5-final-desmithation",
+    "airDate": "2022-10-02",
+    "description": "The Smiths dine at their favourite Chinese restaurant and read their fortune cookies aloud. Pretty normal stuff, until Jerry reads his.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S06E06",
+    "season": 6,
+    "episode": 6,
+    "title": "JuRicksic Mort",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-6-episode-6-juricksic-mort",
+    "airDate": "2022-10-09",
+    "description": "Seemingly out of the blue, Earth's old rulers return. They make a great case for changing the way society does business, but Rick isn't going to put up with it.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S06E07",
+    "season": 6,
+    "episode": 7,
+    "title": "Full Meta Jackrick",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-6-episode-7-full-meta-jackrick",
+    "airDate": "2022-11-20",
+    "description": "Rick and Morty remember some of their old adventures together, which leads them to a stand-off with an old enemy.",
+    "characters": [],
+    "tags": [
+      "meta",
+      "canon"
+    ]
+  },
+  {
+    "id": "S06E08",
+    "season": 6,
+    "episode": 8,
+    "title": "Analyze Piss",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-6-episode-8-analyze-piss",
+    "airDate": "2022-11-27",
+    "description": "Tired of being attacked by goofball supervillains, Rick decides to seek advice about why he's always a target, leading to a breakthrough - for Jerry.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S06E09",
+    "season": 6,
+    "episode": 9,
+    "title": "A Rick in King Mortur's Mort",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-6-episode-9-a-rick-in-king-morturs-mort",
+    "airDate": "2022-12-04",
+    "description": "Morty starts a war on worlds after debunking the entire existence of the Knights of the Sun and is forced to take extreme measures in order to put an end to it all.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S06E10",
+    "season": 6,
+    "episode": 10,
+    "title": "Ricktional Mortpoon's Rickmas Mortcation",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-6-episode-10-ricktional-mortpoons-rickmas-mortcation",
+    "airDate": "2022-12-11",
+    "description": "What starts as a merry Christmas in the Smith household takes an ugly turn when Morty uncovers a betrayal thanks to a gift from a galaxy far, far away.",
+    "characters": [],
+    "tags": [
+      "holiday",
+      "canon",
+      "season-finale"
+    ]
+  },
+  {
+    "id": "S07E01",
+    "season": 7,
+    "episode": 1,
+    "title": "How Poopy Got His Poop Back",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-7-episode-1-how-poopy-got-his-poop-back",
+    "airDate": "2023-10-15",
+    "description": "When Mr. Poopybutthole overstays his welcome at the Smith household, the rest of the family get Rick to deal with the problem. However what starts out as a hang out of friends quickly turns into an out of control bar crawl, especially when a special guest joins the group.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S07E02",
+    "season": 7,
+    "episode": 2,
+    "title": "The Jerrick Trap",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-7-episode-2-the-jerrick-trap",
+    "airDate": "2023-10-22",
+    "description": "Rick and Jerry's minds are accidentally scrambled; they have to learn to set aside their differences to save their family.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S07E03",
+    "season": 7,
+    "episode": 3,
+    "title": "Air Force Wong",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-7-episode-3-air-force-wong",
+    "airDate": "2023-10-29",
+    "description": "Rick, along with the president and Dr. Wong, deal with a situation when an ex-lover of Rick takes over Virginia.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S07E04",
+    "season": 7,
+    "episode": 4,
+    "title": "That's Amorte",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-7-episode-4-thats-amorte",
+    "airDate": "2023-11-05",
+    "description": "The Smith family is enjoying delicious spaghetti for family dinner but Morty uncovers the truth about the dish leading to a horrifying discovery and the collapse of a society.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S07E05",
+    "season": 7,
+    "episode": 5,
+    "title": "Unmortricken",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-7-episode-5-unmortricken",
+    "airDate": "2023-11-12",
+    "description": "The search for Rick Prime takes Rick and Morty to the vast reaches of the multiverse where they have to team up with an old enemy to bring him down for good.",
+    "characters": [],
+    "tags": [
+      "evil-morty",
+      "citadel",
+      "canon"
+    ]
+  },
+  {
+    "id": "S07E06",
+    "season": 7,
+    "episode": 6,
+    "title": "Rickfending Your Mort",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-7-episode-6-rickfending-your-mort",
+    "airDate": "2023-11-19",
+    "description": "As the mind-bending animated adventures continue, Morty gets audited.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S07E07",
+    "season": 7,
+    "episode": 7,
+    "title": "Wet Kuat Amortican Summer",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-7-episode-7-wet-kuat-amortican-summer",
+    "airDate": "2023-11-26",
+    "description": "Rick gives Summer an Attribute Slider as payment for helping clean up his messes. When Morty wants it for himself, the siblings are thrown into an adventure where the term \"sibling bond\" is given a whole new meaning for them.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S07E08",
+    "season": 7,
+    "episode": 8,
+    "title": "Rise of the Numbericons: The Movie",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-7-episode-8-rise-of-the-numbericons-the-movie",
+    "airDate": "2023-12-03",
+    "description": "Morty's math class takes a surprising new turn when he and his math teacher Mr. Goldenfield go on an adventure with Goldenfield's old student, Water-T to battle the Numbericons.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S07E09",
+    "season": 7,
+    "episode": 9,
+    "title": "Mort: Ragnarick",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-7-episode-9-mort-ragnarick",
+    "airDate": "2023-12-10",
+    "description": "In an attempt to answer the age old question if there is an afterlife, Rick has Bigfoot kill him in order to enter Valhalla for a robbery. Things get pretty hectic when the pope gets involved in the situation.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S07E10",
+    "season": 7,
+    "episode": 10,
+    "title": "Fear No Mort",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-7-episode-10-fear-no-mort",
+    "airDate": "2023-12-17",
+    "description": "When Rick and Morty enter into a mysterious new realm called the Fear Hole, the two must learn to overcome their greatest fears and know what it's like to live with themselves.",
+    "characters": [],
+    "tags": [
+      "canon",
+      "season-finale"
+    ]
+  },
+  {
+    "id": "S08E01",
+    "season": 8,
+    "episode": 1,
+    "title": "Summer of All Fears",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-8-episode-1-summer-of-all-fears",
+    "airDate": "2025-05-25",
+    "description": "Rick left the kids in a matrix. Not chill, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S08E02",
+    "season": 8,
+    "episode": 2,
+    "title": "Valkyrick",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-8-episode-2-valkyrick",
+    "airDate": "2025-06-01",
+    "description": "Space Beth calls her dad for a ride, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S08E03",
+    "season": 8,
+    "episode": 3,
+    "title": "The Rick, The Mort & The Ugly",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-8-episode-3-the-rick-the-mort-the-ugly",
+    "airDate": "2025-06-08",
+    "description": "Some guys wanna rebuild the citadel, broh. Seems like a bad idea, broh. Yeehaw stuff, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S08E04",
+    "season": 8,
+    "episode": 4,
+    "title": "The Last Temptation of Jerry",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-8-episode-4-the-last-temptation-of-jerry",
+    "airDate": "2025-06-15",
+    "description": "Broh is risen. The Smiths learn the true meaning of Easter. Kind of. Broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S08E05",
+    "season": 8,
+    "episode": 5,
+    "title": "Cryo Mort a Rickver",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-8-episode-5-cryo-mort-a-rickver",
+    "airDate": "2025-06-22",
+    "description": "Broh! Rick and Morty wanna rob a ship in cryosleep. But people are light sleepers, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S08E06",
+    "season": 8,
+    "episode": 6,
+    "title": "The Curicksous Case of Bethjamin Button",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-8-episode-6-the-curicksous-case-of-bethjamin-button",
+    "airDate": "2025-06-29",
+    "description": "The brohs goes to a theme park Rick loves. Beth and Space Beth stay behind and regress or something.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S08E07",
+    "season": 8,
+    "episode": 7,
+    "title": "Ricker than Fiction",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-8-episode-7-ricker-than-fiction",
+    "airDate": "2025-07-06",
+    "description": "Rick and Morty write the next installment of their favorite movie franchise. Pure cinema, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S08E08",
+    "season": 8,
+    "episode": 8,
+    "title": "Nomortland",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-8-episode-8-nomortland",
+    "airDate": "2025-07-13",
+    "description": "That funemployed life, broh. Jerry makes a friend just as jobless as he is.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S08E09",
+    "season": 8,
+    "episode": 9,
+    "title": "Morty Daddy",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-8-episode-9-morty-daddy",
+    "airDate": "2025-07-20",
+    "description": "Summer and Rick dine OUT, broh. Fancy restaurant stuff. Morty reconnects with someone from his past.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S08E10",
+    "season": 8,
+    "episode": 10,
+    "title": "Hot Rick",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-8-episode-10-hot-rick",
+    "airDate": "2025-07-27",
+    "description": "Brohhhhh. Broh. Sometimes we try weird stuff to let go of the past, broh.",
+    "characters": [],
+    "tags": [
+      "canon",
+      "season-finale"
+    ]
+  },
+  {
+    "id": "S09E01",
+    "season": 9,
+    "episode": 1,
+    "title": "There's Something About Morty",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-9-episode-1-theres-something-about-morty",
+    "airDate": "2026-05-24",
+    "description": "Rick's been lonely, broh. Morty's worried bout side pieces.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S09E02",
+    "season": 9,
+    "episode": 2,
+    "title": "Ricks Days, Seven Nights",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-9-episode-2-ricks-days-seven-nights",
+    "airDate": "2026-05-31",
+    "description": "You try being Rick all the time, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S09E03",
+    "season": 9,
+    "episode": 3,
+    "title": "Rick Fu Hustle",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-9-episode-3-rick-fu-hustle",
+    "airDate": "2026-06-07",
+    "description": "You haven't lived till you've chested up at Trader Joe's, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S09E04",
+    "season": 9,
+    "episode": 4,
+    "title": "A Ricker Runs Through It",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-9-episode-4-a-ricker-runs-through-it",
+    "airDate": "2026-06-14",
+    "description": "Remembering passwords is hard, broh. Special characters, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S09E05",
+    "season": 9,
+    "episode": 5,
+    "title": "Jer Bud",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-9-episode-5-jer-bud",
+    "airDate": "2026-06-21",
+    "description": "Man's best friend, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S09E06",
+    "season": 9,
+    "episode": 6,
+    "title": "Erickerhead",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-9-episode-6-erickerhead",
+    "airDate": "2026-06-28",
+    "description": "Rick's stomach is mad, broh. But it's all-you-can-eat-and-drink here, broh!",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S09E07",
+    "season": 9,
+    "episode": 7,
+    "title": "MortGully: The Last Rickforest",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-9-episode-7-mortgully-the-last-rickforest",
+    "airDate": "2026-07-05",
+    "description": "Rick and Morty gotta evolve, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S09E08",
+    "season": 9,
+    "episode": 8,
+    "title": "Rickuiem Mort a Dream",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-9-episode-8-rickuiem-mort-a-dream",
+    "airDate": "2026-07-12",
+    "description": "Hold still, broh. It'll make you nice, broh.",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S09E09",
+    "season": 9,
+    "episode": 9,
+    "title": "Salute Your Morts",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-9-episode-9-salute-your-morts",
+    "airDate": "2026-07-19",
+    "description": "",
+    "characters": [],
+    "tags": [
+      "canon"
+    ]
+  },
+  {
+    "id": "S09E10",
+    "season": 9,
+    "episode": 10,
+    "title": "Field of Dreams",
+    "watchUrl": "https://www.wcoflix.tv/rick-and-morty-season-9-episode-10-field-of-dreams",
+    "airDate": "2026-07-26",
+    "description": "",
+    "characters": [],
+    "tags": [
+      "canon",
+      "season-finale"
+    ]
+  }
+]
