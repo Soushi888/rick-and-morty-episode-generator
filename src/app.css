@@ -17,7 +17,7 @@ body::after {
   left: 0;
   right: 0;
   height: 38vh;
-  background: url('/rick-and-morty-episode-generator/portal.svg') center bottom / cover no-repeat;
+  background: url('/rick-and-morty-episode-picker/portal.svg') center bottom / cover no-repeat;
   pointer-events: none;
   z-index: 0;
   opacity: 0.28;

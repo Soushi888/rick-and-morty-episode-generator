@@ -29,7 +29,7 @@ bun run test tests/unit/picker.test.ts
 
 ## Architecture
 
-**Static SPA deployed to GitHub Pages** at `/rick-and-morty-episode-generator/`. `@sveltejs/adapter-static` with `fallback: 'index.html'`. The `paths.base` in `svelte.config.js` is set to `/rick-and-morty-episode-generator` when `NODE_ENV=production`.
+**Static SPA deployed to GitHub Pages** at `/rick-and-morty-episode-picker/`. `@sveltejs/adapter-static` with `fallback: 'index.html'`. The `paths.base` in `svelte.config.js` is set to `/rick-and-morty-episode-picker` when `NODE_ENV=production`.
 
 **Episode data** lives in `src/lib/data/episodes.json` — 91 episodes across 9 seasons, committed to the repo. Built by two scripts:
 - `scripts/seed-episodes.ts` (`bun run seed`) — the source of truth: a hand-authored table of `season/episode/title/airDate/slug`, written to `episodes.json`.

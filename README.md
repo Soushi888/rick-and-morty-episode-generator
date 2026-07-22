@@ -1,8 +1,8 @@
-# Rick and Morty Random Episode Generator
+# Rick and Morty Random Episode Picker
 
 A static SPA that picks a random Rick and Morty episode from all 91 episodes across 9 seasons. Each pick links straight to its watch page on **www.wco.tv** (primary) and **www.wcoflix.tv** (fallback). Filter by season range, characters, and tags. Seen episodes are tracked in `localStorage`.
 
-**Live:** https://soushi888.github.io/rick-and-morty-episode-generator/
+**Live:** https://soushi888.github.io/rick-and-morty-episode-picker/
 
 ## Features
 
@@ -56,7 +56,7 @@ Season 9 is airing weekly. As of the last data refresh, episodes 1-7 are live on
 
 ## Deployment
 
-Deploys automatically to GitHub Pages on push to `main` via `.github/workflows/deploy.yml`. The repo must be named `rick-and-morty-episode-generator` so the Pages base path matches `svelte.config.js`.
+Deploys automatically to GitHub Pages on push to `main` via `.github/workflows/deploy.yml`. The repo must be named `rick-and-morty-episode-picker` so the Pages base path matches `svelte.config.js`.
 
 ## Tech Stack
 

@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "rick-and-morty-episode-generator",
+      "name": "rick-and-morty-episode-picker",
       "devDependencies": {
         "@biomejs/biome": "^1",
         "@playwright/test": "^1",
