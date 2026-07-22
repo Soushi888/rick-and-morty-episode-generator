@@ -68,7 +68,7 @@
 <main class="min-h-screen px-4 pt-10 pb-48">
   <header class="text-center select-none mb-10">
     <h1 class="rm-logo text-6xl text-rm-green mb-1">🌀 RICK AND MORTY</h1>
-    <p class="rm-heading text-lg text-white/50 tracking-widest">RANDOM EPISODE GENERATOR</p>
+    <p class="rm-heading text-lg text-white/50 tracking-widest">RANDOM EPISODE PICKER</p>
   </header>
 
   <div class="max-w-6xl mx-auto lg:grid lg:grid-cols-2 lg:gap-10 lg:items-start flex flex-col items-center gap-8">
